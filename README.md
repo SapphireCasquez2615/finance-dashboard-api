@@ -184,9 +184,9 @@ All 25 tests cover authentication, RBAC enforcement, CRUD operations, input vali
 
 Once the server is running, interactive docs are available at:
 
-- **Swagger UI**: [http://localhost:8000/docs](http://localhost:8000/docs)
-- **ReDoc**: [http://localhost:8000/redoc](http://localhost:8000/redoc)
-- **OpenAPI JSON**: [http://localhost:8000/openapi.json](http://localhost:8000/openapi.json)
+- **Swagger UI**: [https://finance-dashboard-apihs.up.railway.app/docs](https://finance-dashboard-apihs.up.railway.app/docs)
+- **ReDoc**: [https://finance-dashboard-apihs.up.railway.app/redoc](https://finance-dashboard-apihs.up.railway.app/redoc)
+- **OpenAPI JSON**: [https://finance-dashboard-apihs.up.railway.app/openapi.json](https://finance-dashboard-apihs.up.railway.app/openapi.json)
 
 ---
 
